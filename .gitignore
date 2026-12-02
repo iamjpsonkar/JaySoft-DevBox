@@ -6,3 +6,4 @@ postgres
 redis
 zookeeper
 docker
+.DS_Store
